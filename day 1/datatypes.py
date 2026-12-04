@@ -1,0 +1,37 @@
+#numeric
+#int
+a=34
+print(type(a))
+#float
+temperature=38.4
+print(type(temperature))
+#complex
+b=2+3j
+print(b)
+print(type(b))
+#string
+name="Navya"
+print(name)
+print(type(name))
+#list
+numbers=[10,20,30,40]
+numbers.append(50)
+print(numbers)
+print(type(numbers))
+#tuple
+marks=(20,45,60)
+print(marks)
+print(type(marks))
+#range
+a=range(1,6)
+print(a)
+print(type(a))
+#dictionary
+student={
+    "name":"Navya",
+    "age":20,
+    "city":"Hyderabad"
+
+}
+print(student)
+print(type(student))
